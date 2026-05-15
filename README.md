@@ -19,6 +19,10 @@ https://github.com/METU-SPACE-Lab/prnet/tree/main/logs
 
 ### Model weights:
 
+HuggingFace: https://huggingface.co/monurcan/prNet
+
+Or, if you prefer TeraBox:
+
 prNet-Large, Main Loop Denoiser: https://terabox.com/s/1GFeV9kMiWAX36Nrh90gfEQ
 
 prNet-Large-Adversarial, Final Denoiser: https://terabox.com/s/1G9m9fKVMlr3B2_mW1Z7juw
