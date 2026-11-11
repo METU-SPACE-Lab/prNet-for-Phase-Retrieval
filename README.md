@@ -1,5 +1,8 @@
 # [prNet: Data-Driven Phase Retrieval via Stochastic Refinement](https://arxiv.org/abs/2507.09608)
-Mehmet Onurcan Kaya and Figen S. Oktem
+<em><a href="https://monurcan.github.io/">Mehmet Onurcan Kaya</a> and <a href="https://blog.metu.edu.tr/figeno/">Figen S. Oktem</a></em>
+
+[![](https://img.shields.io/badge/Paper-PDF-b31b1b)](https://arxiv.org/abs/2507.09608)
+[![](https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/hugging-apps/prnet-phase-retrieval)
 
 This repository contains the official codes for the paper "[prNet: Data-Driven Phase Retrieval via Stochastic Refinement](https://arxiv.org/abs/2507.09608)".
 
